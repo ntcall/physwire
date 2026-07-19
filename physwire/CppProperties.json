@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "name": "KernelMode-x64",
+      "includePath": [
+        "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/km",
+        "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/km/crt",
+        "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/shared",
+        "C:/Program Files (x86)/Windows Kits/10/Include/10.0.26100.0/ucrt"
+      ],
+      "defines": [
+        "POOL_NX_OPTIN=1",
+        "_AMD64_",
+        "_M_AMD64",
+        "NTDDI_VERSION=0x0A000000",
+        "_WIN32_WINNT=0x0A00",
+        "WINNT=1",
+        "WINVER=0x0A00"
+      ],
+      "compilerSwitches": "/kernel",
+      "intelliSenseMode": "windows-msvc-x64"
+    }
+  ]
+}
