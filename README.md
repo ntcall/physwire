@@ -1,4 +1,4 @@
-# physwire
+# physwire "RDMA"
 
 A two-component system for remote physical memory access over a local network.  
 Allows tools like **MemProcFS / PCILeech** to read physical memory from a remote machine as if a real DMA card were present.  
